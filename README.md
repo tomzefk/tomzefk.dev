@@ -54,7 +54,7 @@ npm run preview
 
 ## Status
 
-🚧 In development.
+In development.
 
 I wanted this website to be more than a résumé.
 
